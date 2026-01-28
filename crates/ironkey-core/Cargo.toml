@@ -1,0 +1,54 @@
+[package]
+name = "ironkey-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Core library for Ironkey multi-chain cryptocurrency wallet"
+
+[dependencies]
+# Crypto
+bip39.workspace = true
+coins-bip32.workspace = true
+k256.workspace = true
+ed25519-dalek.workspace = true
+aes-gcm.workspace = true
+argon2.workspace = true
+rand.workspace = true
+zeroize.workspace = true
+sha2.workspace = true
+sha3.workspace = true
+ripemd.workspace = true
+hex.workspace = true
+bs58.workspace = true
+bech32.workspace = true
+rlp.workspace = true
+base64.workspace = true
+
+# Serialization
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+
+# Async
+tokio.workspace = true
+reqwest.workspace = true
+async-trait.workspace = true
+
+# Error handling
+thiserror.workspace = true
+
+# Utilities
+uuid.workspace = true
+chrono.workspace = true
+dirs.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util", "macros"] }
+tempfile.workspace = true
+
+[features]
+default = []
+yubikey = []
