@@ -1,0 +1,111 @@
+# Ironkey Chain Definitions
+# This file defines the supported blockchain networks and their configurations
+
+[ethereum]
+name = "Ethereum Mainnet"
+symbol = "ETH"
+curve = "secp256k1"
+chain_id = 1
+derivation_path = "m/44'/60'/0'/0/0"
+rpc_urls = [
+    "https://eth.llamarpc.com",
+    "https://rpc.ankr.com/eth"
+]
+explorer_url = "https://etherscan.io"
+enabled = true
+
+[arbitrum]
+name = "Arbitrum One"
+symbol = "ETH"
+curve = "secp256k1"
+chain_id = 42161
+derivation_path = "m/44'/60'/0'/0/0"
+rpc_urls = [
+    "https://arb1.arbitrum.io/rpc",
+    "https://rpc.ankr.com/arbitrum"
+]
+explorer_url = "https://arbiscan.io"
+enabled = true
+
+[optimism]
+name = "Optimism"
+symbol = "ETH"
+curve = "secp256k1"
+chain_id = 10
+derivation_path = "m/44'/60'/0'/0/0"
+rpc_urls = [
+    "https://mainnet.optimism.io",
+    "https://rpc.ankr.com/optimism"
+]
+explorer_url = "https://optimistic.etherscan.io"
+enabled = false
+
+[base]
+name = "Base"
+symbol = "ETH"
+curve = "secp256k1"
+chain_id = 8453
+derivation_path = "m/44'/60'/0'/0/0"
+rpc_urls = [
+    "https://mainnet.base.org",
+    "https://rpc.ankr.com/base"
+]
+explorer_url = "https://basescan.org"
+enabled = false
+
+[polygon]
+name = "Polygon"
+symbol = "MATIC"
+curve = "secp256k1"
+chain_id = 137
+derivation_path = "m/44'/60'/0'/0/0"
+rpc_urls = [
+    "https://polygon-rpc.com",
+    "https://rpc.ankr.com/polygon"
+]
+explorer_url = "https://polygonscan.com"
+enabled = false
+
+[bitcoin]
+name = "Bitcoin Mainnet"
+symbol = "BTC"
+curve = "secp256k1"
+derivation_path = "m/84'/0'/0'/0/0"
+rpc_urls = [
+    "https://blockstream.info/api"
+]
+explorer_url = "https://blockstream.info"
+enabled = true
+
+[solana]
+name = "Solana Mainnet"
+symbol = "SOL"
+curve = "ed25519"
+derivation_path = "m/44'/501'/0'/0'"
+rpc_urls = [
+    "https://api.mainnet-beta.solana.com"
+]
+explorer_url = "https://solscan.io"
+enabled = true
+
+[aptos]
+name = "Aptos Mainnet"
+symbol = "APT"
+curve = "ed25519"
+derivation_path = "m/44'/637'/0'/0'/0'"
+rpc_urls = [
+    "https://fullnode.mainnet.aptoslabs.com"
+]
+explorer_url = "https://explorer.aptoslabs.com"
+enabled = true
+
+[near]
+name = "Near Mainnet"
+symbol = "NEAR"
+curve = "ed25519"
+derivation_path = "m/44'/397'/0'"
+rpc_urls = [
+    "https://rpc.mainnet.near.org"
+]
+explorer_url = "https://nearblocks.io"
+enabled = false
